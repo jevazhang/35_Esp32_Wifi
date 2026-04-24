@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"35_esp32_wifi\startup_stm32f103xe.o"
+"35_esp32_wifi\main.o"
+"35_esp32_wifi\gpio.o"
+"35_esp32_wifi\usart.o"
+"35_esp32_wifi\stm32f1xx_it.o"
+"35_esp32_wifi\stm32f1xx_hal_msp.o"
+"35_esp32_wifi\stm32f1xx_hal_gpio_ex.o"
+"35_esp32_wifi\stm32f1xx_hal_tim.o"
+"35_esp32_wifi\stm32f1xx_hal_tim_ex.o"
+"35_esp32_wifi\stm32f1xx_hal_uart.o"
+"35_esp32_wifi\stm32f1xx_hal.o"
+"35_esp32_wifi\stm32f1xx_hal_rcc.o"
+"35_esp32_wifi\stm32f1xx_hal_rcc_ex.o"
+"35_esp32_wifi\stm32f1xx_hal_gpio.o"
+"35_esp32_wifi\stm32f1xx_hal_dma.o"
+"35_esp32_wifi\stm32f1xx_hal_cortex.o"
+"35_esp32_wifi\stm32f1xx_hal_pwr.o"
+"35_esp32_wifi\stm32f1xx_hal_flash.o"
+"35_esp32_wifi\stm32f1xx_hal_flash_ex.o"
+"35_esp32_wifi\stm32f1xx_hal_exti.o"
+"35_esp32_wifi\system_stm32f1xx.o"
+"35_esp32_wifi\wifi.o"
+"35_esp32_wifi\eps32.o"
+--library_type=microlib --strict --scatter "35_Esp32_Wifi\35_Esp32_Wifi.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "35_Esp32_Wifi.map" -o 35_Esp32_Wifi\35_Esp32_Wifi.axf
